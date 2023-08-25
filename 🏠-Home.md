@@ -11,4 +11,4 @@
 ### 1주차
 |Day 1|Day 2|Day 3|Day 4|
 |---|---|---|---|
-|[8/22]()|[8/23]()|[8/24]()|[8/25]()|
+|[8/22](https://abiding-country-a58.notion.site/1-129d173d71c94854ba5221a8edc0983d?pvs=4)|[8/23](https://abiding-country-a58.notion.site/2-f492e50b1f98476ea1b7e78c7de501e0?pvs=4)|[8/24](https://abiding-country-a58.notion.site/3-d9f38a6e5d2543128582a6ad68ecfe74?pvs=4)|[8/25](https://abiding-country-a58.notion.site/4-8d0c6e78f5e24610a56a5ad159141529?pvs=4)|
